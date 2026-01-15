@@ -1,0 +1,42 @@
+ LOW PRIORITY (Stable patient)
+Field	Value
+Name	Arun
+Age	28
+Heart Rate	72
+Systolic BP	120
+Diastolic BP	80
+SpO₂	98
+Temperature	36.8
+Symptoms	mild headache
+
+➡ Expected result
+Priority: LOW
+Waiting Time: 60 minutes
+ MEDIUM PRIORITY (Needs observation)
+Field	Value
+Name	Suresh
+Age	45
+Heart Rate	95
+Systolic BP	135
+Diastolic BP	90
+SpO₂	94
+Temperature	38.2
+Symptoms	fever, cough
+
+➡ Expected result
+Priority: MEDIUM
+Waiting Time: 30 minutes
+ HIGH PRIORITY (Urgent)
+Field	Value
+Name	Priya
+Age	60
+Heart Rate	120
+Systolic BP	160
+Diastolic BP	100
+SpO₂	90
+Temperature	39.5
+Symptoms	chest pain, dizziness
+
+➡ Expected result
+Priority: HIGH
+Waiting Time: 10 minutes
